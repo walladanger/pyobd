@@ -3,5 +3,5 @@ pyserial==3.5
 numpy==1.26.4
 tornado==3.2.1
 pint==0.24.4
-pillow==10.4.0
+pillow==12.3.0
 six==1.16.0
