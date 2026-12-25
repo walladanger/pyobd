@@ -1,5 +1,5 @@
 numpy==2.2.4
-pillow==11.1.0
+pillow==12.3.0
 Pint==0.24.4
 pyserial==3.5
 six==1.17.0
